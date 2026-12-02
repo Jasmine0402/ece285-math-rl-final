@@ -6,6 +6,8 @@ ECE285 三人项目：用 **Qwen2.5-Math-1.5B、GRPO 和 LoRA** 比较结果奖�
 
 ## 阅读入口
 
+- **Final 对照开发**：[C-bounded PRM 分数打乱](experiments/prm_shuffle_control/README.md)，提供训练接入和 CPU 回放。配对 GPU 实验待运行。
+
 - **最新 CPU 分析**：[长度相关性与格式配对统计](execution/length_confound_audit_20261112/README.md)，含 seed17/42 汇总、脚本与复现边界。
 
 - **期中报告**：[PDF](midterm_neurips_20261109/ece285_midterm_report_20261109.pdf) · [LaTeX](midterm_neurips_20261109/main.tex) · [引用核对](midterm_neurips_20261109/citation_verification.json)
